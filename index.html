@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Barbers - The Belgrade Barbers</title>
+    <link
+     rel="icon"
+     href="img/straight-razor-svgrepo-com.svg"
+     type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@1&family=Open+Sans&family=Oswald&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header ff-secondary">
+        <button class="nav-open"><img src="img/hamburger-2-menu-mobile-svgrepo-com.svg" alt="nav open button"></button>
+        <nav class="nav-primary">
+            <ul role="list" class="clr-primary-100 flex nav-list">
+                <button class="nav-close"><img src="img/close-svgrepo-com.svg" alt="nav close button"></button>
+                <li class="list-item"><a class="nav-link">O NAMA</a></li>
+                <li class="list-item"><a class="nav-link">PRODAVNICA</a></li>
+                <li class="list-item"><a class="nav-link">ZAKAZIVANJE</a></li>
+                <li class="list-item"><a class="nav-link">CENOVNIK</a></li>
+                <li class="list-item"><a class="nav-link">TIM</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img class="hero__img"
+            srcset="img/TheBelgradeBarbers-2000x939.jpg 2000w,
+             img/TheBelgradeBarbers-1536x721.jpg 1536w"
+            src="img/TheBelgradeBarbers-2000x939.jpg" 
+            sizes="(min-width: 700px) 2000w, 1536w"
+            alt="the man with 
+            beard sitting in front of barbers shop,smoking a cigar">
+        </section>
+
+        <section class="mb-6 about">
+            <div class="container">
+                <h1 class="about__title ff-secondary fs-800 clr-primary-900 text-center">O BARBERSIMA</h1>
+                <div class="row">
+                    <div class="col">
+                        <p class="mb-2 about__text clr-primary-500 fs-200">The Barbers su beogradski berberi.
+                             Barbershop The Barbers je teleport 
+                             u neko drugo vreme
+                              izgledom i pravilima berbernica od
+                               pre jednog veka. 
+                               Dođi i vidi kako je to nekada bilo,
+                                kako su nekada naši stari
+                                 provodili vreme
+                                 u tadašnjim berbernicama.
+                                  Kod nas je zagarantovana
+                                   jedna stvar, a to su dve stvari:
+                                    dobra rakija na naš račun,
+                                    prijatna atmosfera i druženje,
+                             i naravno najbolja brada i frizura!</p>
+                    </div>
+                    <div class="col">
+                        <p class="mb-2 about__text clr-primary-500 fs-200">U srcu Beograda, na uglu Crnogorske i Karađorđeve,
+                         nalazi se najpoznatija beogradska berbernica.
+                          Kod nas je uvek dobro druženje i pravo mesto za opuštanje uz
+                           priču sa bricom i drugim mušterijama .
+                            Kod nas nema zakazivanja, samo navrati,
+                             pitaj ko je poslednji i sačekaj svoj red! Brice 
+                             iz barbersa poštuju tradiciju, ali i prate najnovije 
+                             svetske trendove,
+                         tako da za svoju frizuru i bradu brige nemaš!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop parallax-section">
+            <div class="shop__content parallax-content text-center container">
+                <h3 class="shop__title ff-secondary fs-800 clr-primary-100 text-center">Barbers Prodavnica</h3>
+                <p class="shop__text ff-accent clr-accent-500 fs-450 text-center">Ako ti treba dobar i proveren proizvod za negu i<br>
+                    fazoniranje kose ili brade, poseti našu prodavnicu!</p>
+                <button class="m-auto btn btn--shop bg-accent-500 clr-primary-100 fs-200 ff-secondary">BARBERS PRODAVNICA</button>
+            </div>
+        </section>
+
+        <section class="app">
+            <div class="container">
+                <div class="row-center">
+                    <div class="col">
+                        <h3 class="app__title ff-secondary text-center fs-800">BARBERS 2.0</h3>
+                        <p class="mb-2 app__text clr-primary-500 fs-200">Kako bismo izašli u susret onima koji nisu uvek u mogućnosti da
+                             sačekaju svoj red, uveli smo dodatnu opciju zakazivanja. Jedan deo berbernice nastavlja
+                              da radi po starom sistemu (<em>svrati i sačekaj svoj red</em>), dok drugi deo radi po
+                               principu zakazivanja! Obe opcije vrlo su
+                             jednostavne a ako želiš da zakažeš svoj termin preuzmi The Barbers aplikaciju.</p>
+                        <button class="fs-200 btn btn--app m-auto ff-secondary clr-primary-100 bg-accent-500">PREUZMI APLIKACIJU</button>        
+                    </div>
+                    <div class="col">
+                        <img class="app__img" src="img/barbers-app.png" alt="image of phone with barbers app on screen">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services clr-primary-100">
+            <div class="parallax-section">
+            <div class="parallax-content container">
+                <h2 class="services__title fs-800 ff-secondary text-center">USLUGE</h2>
+                <em class="services__subtitle ff-accent">Baci oko na naše usluge i njihove cene!</em>
+                <div class="row">
+                    <div class="col">
+                        <div class="mb-2">
+                            <div class="services__service">
+                                <span class="ff-secondary fs-450 fw-600">Šišanje</span><div class="services__dots"></div><span class="services__price clr-accent-500">1300din</span>
+                            </div>
+                            <p class="fs-200">Odi da te napravimo da budeš lep!</p>
+                        </div>
+
+
+                        <div class="services__service">
+                            <span class="ff-secondary fs-450 fw-600">Brijanje glave</span><div class="services__dots"></div><span class="services__price clr-accent-500">900din</span>
+                        </div>
+                        <p class="fs-200">Kao od majke rođen!</p>
+                    </div>
+                    
+                    <div class="col">
+                        <div class="mb-2">
+                            <div class="services__service">
+                                <span class="ff-secondary fs-450 fw-600">Brijanje</span><div class="services__dots"></div><span class="services__price clr-accent-500">700din</span>
+                            </div>
+                            <p class="fs-200">Pravi berberaj!</p>
+                        </div>
+
+                        <div class="services__service">
+                            <span class="ff-secondary fs-450 fw-600">Hedonizam Brijanje</span><div class="services__dots"></div><span class="services__price clr-accent-500">1300din</span>
+                        </div>
+                        <p class="fs-200">Topao peškir i opuštanje!</p>
+                    </div>
+                    <div class="col">
+                        <div class="mb-2">
+                            <div class="services__service">
+                                <span class="ff-secondary fs-450 fw-600">Sređivanje brade</span><div class="services__dots"></div><span class="services__price clr-accent-500">700din</span>
+                            </div>
+                            <p class="fs-200">Kad ti napravimo bradu ima da budes lep ki upisan!</p>
+                        </div>
+
+
+                        <div class="services__service">
+                            <span class="ff-secondary fs-450 fw-600">Sređivanje brkova</span><div class="services__dots"></div><span class="services__price clr-accent-500">400din</span>
+                        </div>
+                        <p class="fs-200">Će ti sredimo mustaće!</p>
+                    </div>
+               
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="team">
+            <div class="container">
+                <h3 class="team__title fs-800 ff-secondary clr-primary-900 mb-1 text-center">TIM BARBERSA</h3>
+                <div class="row">
+                    <div class="team__member">
+                        <div class="member__text">
+                            <h4 class="member__name ff-secondary fs-500 text-center">KARLO ZAGORAC</h4>
+                            <em class="member__title ff-accent fs-200 clr-accent-500 text-center">Barber</em>
+                            <p class="clr-primary-500 fs-200 text-center text-container">Majstor Karlo ili samo Deda.
+                                 Nije najstariji ali tako izgleda.
+                                 Preko zime deci raznosi poklone, porodičan čovek.
+                                 Specijalnosti : Trimovanje brade, šišanje..</p>
+                        </div>
+                    </div>
+                
+                    <div class="team__member">
+                        <div class="member__text">
+                            <h4 class="member__name ff-secondary fs-500 text-center">BATA KOVAČEVIĆ</h4>
+                            <em class="member__title ff-accent fs-200 clr-accent-500 text-center">Barber</em>
+                            <p class="clr-primary-500 fs-200 text-center text-container">
+                                Majstor Bata ili Batavaža. Voleo bi da bude zvezda granda. Voli da peva.
+                                 Loži se na turbo punk, voli svog psa Ajru više od svega.
+                                  Specijalnosti : Trimovanje brade, šišanje, brijanje.</p>
+                        </div>
+                    </div>
+
+                    <div class="team__member">
+                        <div class="member__text text-center">
+                            <h4 class="member__name ff-secondary fs-500 text-center">MILAN DESPINIĆ</h4>
+                            <em class="member__title ff-accent fs-200 clr-accent-500 text-center">Barber</em>
+                            <p class="clr-primary-500 fs-200 text-center text-container">
+                                Majstor Milanče ili samo ČE. Bio je hipster i pre nego je
+                                 saznao da je taj. Loži se na zanate, porodičan čovek. 
+                                 Specijalnosti : Trimovanje brade, šišanje, brijanje.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="parallax-section text-center map">
+            <button class="parallax-content btn btn--map clr-primary-100 bg-accent-500 ff-secondary">MAPA</button>
+        </section>
+    </main>
+    <footer class="footer fs-200 bg-primary-900 clr-primary-100">
+        <div class="container">
+            <div class="row">
+
+                <div class="col">
+                    <h3 class="fs-450 ff-secondary">GDE SE NALAZIMO?</h3>
+                    <p>Jedan deo berbernice radi na zakazivanje,
+                        a drugi po starom sistemu čekanja reda!</p>
+                    <a href="#">
+                        <img src="img/location-pin-svgrepo-com.svg" alt="location icon">
+                        Karađorđeva 49/1
+                        Belgrade, Serbia
+                    </a>
+                    <a href="#">
+                        <img src="img/phone-225-svgrepo-com.svg" alt="phone icon">
+                        +381 60 082 81 33
+                    </a>
+                    <a href="#">
+                        <img src="img/mail-svgrepo-com.svg" alt="location icon">
+                        bgbarbers@gmail.com 
+                    </a>
+                </div>
+
+                <div class="col">
+                    <h3 class="fs-450 ff-secondary">KADA RADIMO?</h3>
+                    <em>Utorak-Subota: 11-19h</em>
+                    <em>Nedelja-Ponedeljak: Ne radimo!</em>
+                    <p>Jer i Barbersi imaju dušu!</p>
+                    <a class="clr-accent-500" href="#">Klikni ako bi da zakažeš</a>
+                </div>
+
+                <div class="col">
+                    <h3 class="fs-450 ff-secondary">PRATI BARBERSE</h3>
+                    <div class="row two-col">
+                        <div class="col">
+                            <a href="#"><img src="img/social-instagram-svgrepo-com.svg" alt="instagram icon">Instagram</a>
+                            <a href="#"><img src="img/social-youtube-svgrepo-com.svg" alt="youtube icon">YouTube</a>
+                        </div>
+                        <div class="col">
+                            <a href="#"><img src="img/social-facebook-svgrepo-com.svg" alt="facebook icon">Facebook</a>
+                            <a href="#"><img src="img/social-tiktok-svgrepo-com.svg" alt="tiktok icon">Tik-Tok</a>
+                        </div>
+                    </div>
+                    <h3 class="fs-450 ff-secondary">ČESTO POSTAVJANA PITANJA</h3>
+                    <a class="clr-accent-500" href="#">Klikni ovde i pročitaj!</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
